@@ -1,0 +1,21 @@
+h5
+{
+font-family: "trajan-pro-3", serif;
+font-weight: 400;
+font-size: 70%;
+font-style: normal;
+text-align: center;
+color: #232323;
+margin-bottom: .5rem;
+line-height: 1.2;
+}
+
+p
+{
+font-family: "open-sans", sans-serif;
+font-weight: 300;
+font-size: 50%;
+text-align: center;
+color: #777777;
+line-height: 2.00;
+}

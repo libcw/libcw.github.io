@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        h1, h2, h3 {
+            color: #0056b3;
+        }
+        h2 {
+            margin-top: 20px;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 5px;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+        .skills ul li {
+            margin: 5px 0;
+            background: #e6f3ff;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .language-switcher {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+        }
+        .flag {
+            width: 30px;
+            height: 20px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+       .flag:hover {
+           transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="language-switcher">
+            <a href="index.html"><img src="uk.png" alt="English Version" class="flag"></a>
+            <a href="pl.html"><img src="pl.png" alt="Polish Version" class="flag"></a>
+        </div>
+        <div class="header">
+            <img src="photo.jpg" alt="Photo">
+            <h1>Wojciech Libudzic</h1>
+            <h3><i>Curriculum Vitae</i></h3>
+        </div>
+
+        <div class="section">
+            <h2>Edukacja</h2>
+            <p><strong>Politechnika Warszawska (2014 - 2019)</strong></p>
+            <p>Wydział Matematyki i Nauk Informacyjnych, Informatyka</p>
+        </div>
+        <div class="section">
+            <h2>Doświadczenie Zawodowe</h2>
+            <h3>Urząd Komunikacji Elektronicznej (2018)</h3>
+            <ul>
+                <li>Staż jako obowiązkowa część programu studiów</li>
+                <li>Tworzenie rozwiązań do automatyzacji wprowadzania danych do systemów informatycznych</li>
+                <li>Wsparcie techniczne dla pracowników</li>
+            </ul>
+
+            <h3>Sykstus Trading Systems (2020 – 2025)</h3>
+            <ul>
+                <li>Rozwój zautomatyzowanego systemu transakcyjnego dla rynków finansowych</li>
+                <li>Budowanie partnerstw z wiodącymi podmiotami w branży technologii finansowych</li>
+                <li>Zapewnianie zgodności z wymaganiami regulacyjnymi</li>
+            </ul>
+
+            <h3>Link2.Love (2025)</h3>
+            <ul>
+                <li>Rozwój międzynarodowej platformy społecznościowej</li>
+                <li>Działania marketingowe ukierunkowane na rynek międzynarodowy</li>
+                <li>Integracja technologii płatniczych</li>
+            </ul>
+        </div>
+
+        <div class="section skills">
+            <h2>Umiejętności</h2>
+            <ul>
+                <li><strong>Programowanie:</strong> Python, Django, Design Patterns, REST API, OOP, TDD/BDD</li>
+                <li><strong>Bazy Danych:</strong> PostgreSQL, SQLAlchemy</li>
+                <li><strong>DevOps:</strong> Docker/Podman, CI/CD</li>
+                <li><strong>Administracja Systemami:</strong> Red Hat Enterprise Linux (i inne zgodne)</li>
+                <li><strong>Analiza Danych:</strong> Numpy, Pandas, Matplotlib, Scikit-Learn, TensorFlow (podstawy)</li>
+                <li><strong>Kontrola Wersji:</strong> Git</li>
+                <li><strong>Inne:</strong> Metodologie Zarządzania Projektami, Prawo Jazdy (kategoria B)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Języki</h2>
+            <ul>
+                <li>Polski - ojczysty</li>
+                <li>Angielski - zaawansowany (B2/C1)</li>
+                <li>Niemiecki - średniozaawansowany (B1)</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
